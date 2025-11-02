@@ -1,0 +1,16 @@
+{
+    "name": "readera-library-backup-to-markdown",
+    "version": "1.0.0",
+    "description": "Reads the library.json from ReadEra App backup and outputs a Markdown file",
+    "license": "MIT",
+    "author": "Diego Oliveira",
+    "type": "module",
+    "main": "main.ts",
+    "scripts": {
+        "generate": "node --import=tsx main.ts"
+    },
+    "devDependencies": {
+        "@types/node": "^24.9.2",
+        "tsx": "^4.20.6"
+    }
+}
